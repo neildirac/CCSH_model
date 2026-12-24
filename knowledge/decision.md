@@ -15,7 +15,7 @@
 
 ## 遠端非預設分支
 
-- **狀態：已檢視，暫不合併**。`origin/codex/west-landing-370` 比 `main` 多 30 個 commit，包含多處西棟模型、路線、測試和校正文件修改；GitHub 搜尋沒有找到這個分支的 pull request。該分支文件說明照片、影片和比對圖留在本機，現有 checkout 也沒有這些素材。
+- **狀態：已檢視，暫不合併**。`upstream/codex/west-landing-370` 比 `main` 多 30 個 commit，包含多處西棟模型、路線、測試和校正文件修改；GitHub 搜尋沒有找到這個分支的 pull request。該分支文件說明照片、影片和比對圖留在本機，現有 checkout 也沒有這些素材。
 - 原始 repo 的 `upstream/main` 已抓取；相較 fork `main` 沒有額外 commit。`origin/main` 多出的兩個 commit 是本次知識文件提交。
 - **推薦：**先保留為獨立工作線，不直接合併到 `main`。大量場景幾何及路線改動需要同素材核對，且非預設分支沒有 PR 說明或審查紀錄。
 - **後續：**目前按 `main` 路線繼續；取得對應素材或有正式合併依據後，再比較該分支的改動。
